@@ -1,0 +1,17 @@
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.env
+staticfiles/
+media/
+*.zip
+BusEase_Project/
+*.sqlite3-journal
+.vscode/
+.idea/
+*.log
